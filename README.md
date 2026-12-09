@@ -83,9 +83,6 @@ ANC Education · University of West London
 **Foundation Programme in Computing**  
 ANC Education · University of West London
 
-### 🏆 Activities & Achievements
-
-- **Code Sprint 8.0** — Participant (2024).
 
 ### 🌱 Currently Exploring
 
